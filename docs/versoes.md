@@ -1,6 +1,6 @@
 # Versões do ManoChat
 
-Consulte [Releases](https://github.com/lbk-media-house/manochat/releases) para conferir o que mudou, quem contribuiu e quais cuidados tomar antes de atualizar. Enquanto não houver uma versão estável, trate o código da branch `main` como uma versão de desenvolvimento. Anote o commit instalado com `git rev-parse HEAD`.
+Consulte [Releases](https://github.com/lbk-creative-engineering/manochat/releases) para conferir o que mudou, quem contribuiu e quais cuidados tomar antes de atualizar. Enquanto não houver uma versão estável, trate o código da branch `main` como uma versão de desenvolvimento. Anote o commit instalado com `git rev-parse HEAD`.
 
 ## Para quem instala
 

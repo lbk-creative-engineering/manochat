@@ -20,7 +20,7 @@ A primeira construção baixa as imagens de Node.js e PostgreSQL e os pacotes p�
 ## 2. Baixe e execute
 
 ```bash
-git clone https://github.com/lbk-media-house/manochat.git
+git clone https://github.com/lbk-creative-engineering/manochat.git
 cd manochat
 bash install.sh
 ```
