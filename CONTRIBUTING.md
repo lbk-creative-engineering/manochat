@@ -4,9 +4,9 @@ Use dados inventados e contas de teste. Leia o [manual](docs/instalacao.md) e as
 
 ## Antes de escrever código
 
-Procure o assunto nas [issues](https://github.com/lbk-media-house/manochat/issues). Se o problema ainda não apareceu, [relate o erro ou proponha uma melhoria](https://github.com/lbk-media-house/manochat/issues/new/choose). Para uma mudança grande, descreva primeiro um caso de uso. Dá para contribuir também reproduzindo um erro na demonstração, melhorando o manual ou acrescentando um teste.
+Procure o assunto nas [issues](https://github.com/lbk-creative-engineering/manochat/issues). Se o problema ainda não apareceu, [relate o erro ou proponha uma melhoria](https://github.com/lbk-creative-engineering/manochat/issues/new/choose). Para uma mudança grande, descreva primeiro um caso de uso. Dá para contribuir também reproduzindo um erro na demonstração, melhorando o manual ou acrescentando um teste.
 
-Se você não tem acesso de escrita, crie um fork e trabalhe em uma branch sua. Ao abrir o pull request, escolha `lbk-media-house/manochat` e a branch `main` como destino.
+Se você não tem acesso de escrita, crie um fork e trabalhe em uma branch sua. Ao abrir o pull request, escolha `lbk-creative-engineering/manochat` e a branch `main` como destino.
 
 ## Ambiente de desenvolvimento
 

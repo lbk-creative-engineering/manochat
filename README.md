@@ -9,7 +9,7 @@ O ManoChat roda no seu servidor. Cada instalação atende uma conta profissional
 Você precisa de Git, Bash, Docker com Compose 2.24.0 ou posterior, OpenSSL e curl. No Windows, use o terminal do WSL 2 com Docker disponível.
 
 ```bash
-git clone https://github.com/lbk-media-house/manochat.git
+git clone https://github.com/lbk-creative-engineering/manochat.git
 cd manochat
 bash install.sh
 ```
